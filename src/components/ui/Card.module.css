@@ -1,0 +1,24 @@
+/* src/components/ui/Card.module.css */
+.card {
+  background-color: var(--card-bg, #ffffff) !important;
+  border: 1px solid var(--border-color, #e5e7eb) !important;
+  border-radius: 16px !important; /* Илүү бөөрөнхий */
+  padding: 24px !important;
+  margin-bottom: 20px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Хулгана дээр нь очиход бага зэрэг өргөгдөх эффект */
+.card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Dark mode-д зориулсан сүүдэр */
+[data-theme='dark'] .card {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3) !important;
+}

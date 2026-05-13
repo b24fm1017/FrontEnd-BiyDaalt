@@ -1,0 +1,16 @@
+/* src/components/layout/NavBar.module.css */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+.links { display: flex; gap: 20px; }
+.link { text-decoration: none; color: var(--text-color); font-weight: 500; }
+.link:hover { color: var(--primary-color); }
+.themeBtn { 
+  background: none; border: 1px solid var(--border-color); 
+  padding: 5px 15px; border-radius: 20px; cursor: pointer; color: var(--text-color);
+}

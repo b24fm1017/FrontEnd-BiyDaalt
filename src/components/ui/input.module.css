@@ -1,0 +1,48 @@
+/* src/components/ui/Input.module.css */
+
+.wrapper {
+  margin-bottom: 25px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+}
+
+.label {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  color: var(--text-color) !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+  text-align: left !important;
+}
+
+.inputField {
+  width: 100% !important;
+  padding: 15px 20px !important; /* Илүү том, зайтай */
+  font-size: 16px !important;
+  border-radius: 12px !important; /* Илүү бөөрөнхий */
+  background-color: var(--bg-color) !important;
+  color: var(--text-color) !important;
+  border: 2px solid var(--border-color) !important;
+  outline: none !important;
+  transition: all 0.2s ease !important;
+  box-sizing: border-box !important;
+}
+
+/* Курсор орох үед */
+.inputField:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15) !important;
+  background-color: var(--bg-color) !important;
+}
+
+.errorInput {
+  border-color: #ff4d4f !important;
+}
+
+.errorMsg {
+  color: #ff4d4f !important;
+  font-size: 12px !important;
+  margin-top: 5px !important;
+  font-weight: 500 !important;
+}
